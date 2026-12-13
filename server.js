@@ -3,6 +3,7 @@ const mongoose = require("mongoose");
 const authRoute = require("./routes/authroute");
 const loginRoute = require("./routes/loginroute");
 const createDB = require("./DB/createDB");
+const postRoutes = require("./routes/postRoutes");
 const dotenv = require("dotenv");
 const cors = require("cors");
 dotenv.config();
